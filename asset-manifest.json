@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/healthcare/static/css/main.5f316644.css",
+    "main.js": "/healthcare/static/js/main.ad0996b3.js",
+    "static/js/453.cd12b62b.chunk.js": "/healthcare/static/js/453.cd12b62b.chunk.js",
+    "index.html": "/healthcare/index.html",
+    "main.5f316644.css.map": "/healthcare/static/css/main.5f316644.css.map",
+    "main.ad0996b3.js.map": "/healthcare/static/js/main.ad0996b3.js.map",
+    "453.cd12b62b.chunk.js.map": "/healthcare/static/js/453.cd12b62b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f316644.css",
+    "static/js/main.ad0996b3.js"
+  ]
+}
